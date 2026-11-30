@@ -20,6 +20,7 @@
 - [setInterval](17-set-interval)
 - [Walker OOP](18-walker)
 - [Fireworks/Particle Demo](19-particles)
+- [Ball OOP](20-ball)
 
 ## Projects
 - [Interactive Scene](scene)
