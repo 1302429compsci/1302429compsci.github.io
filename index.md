@@ -21,6 +21,7 @@
 - [Walker OOP](18-walker)
 - [Fireworks/Particle Demo](19-particles)
 - [Ball OOP](20-ball)
+- [Connected Nodes](21-nodes)
 
 ## Projects
 - [Interactive Scene](scene)
