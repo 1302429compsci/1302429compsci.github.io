@@ -71,14 +71,20 @@ function mousePressed() {
   let x = Math.floor(mouseX/CELL_SIZE);
   let y = Math.floor(mouseY/CELL_SIZE);
 
-  // self
-  toggleCell(x, y);
-
-  // neighbours
-  toggleCell(x - 1, y);
-  toggleCell(x + 1, y);
-  toggleCell(x, y - 1);
-  toggleCell(x, y + 1);
+  if (mouseButton.left) {
+    // self
+    toggleCell(x, y);
+  
+    // neighbours
+    toggleCell(x - 1, y);
+    toggleCell(x + 1, y);
+    toggleCell(x, y - 1);
+    toggleCell(x, y + 1);
+  }
+  else {
+    // self
+    toggleCell(x, y);
+  }
 
 }
 
