@@ -1,6 +1,6 @@
 // 2d rectangular grid demo
 
-const CELL_SIZE = 100;
+const CELL_SIZE = 50;
 
 let rows;
 let cols;
