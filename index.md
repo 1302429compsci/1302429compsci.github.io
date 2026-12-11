@@ -29,3 +29,4 @@
 - [Arrays and Object Notation](array-objects)
 - [Grid Based Game](grid-game)
 - [Bresenham's Line Algorithm](line-algorithm)
+- [Pathfinding](pathfinding)
